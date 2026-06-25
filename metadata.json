@@ -1,0 +1,6 @@
+{
+  "name": "ViajaSeguroLV",
+  "description": "Explora el mundo con seguridad, comodidad y confianza con ViajaSeguroLV, tu agencia de viajes multilingüe premium y asistente virtual inteligente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
